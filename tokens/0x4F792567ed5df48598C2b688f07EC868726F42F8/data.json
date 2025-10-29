@@ -1,0 +1,14 @@
+{
+    "contract": "0x4F792567ed5df48598C2b688f07EC868726F42F8",
+    "type": "URC-20",
+    "name": "Cabbage",
+    "symbol": "CBG",
+    "decimals": 18,
+    "description": "Kol Goreng",
+    "website": "",
+    "github": "",
+    "telegram": "",
+    "medium": "",
+    "twitter": "",
+    "facebook": ""
+  }
